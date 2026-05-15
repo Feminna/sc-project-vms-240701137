@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  :root {
+    --background: 222 47% 4%;
+    --foreground: 210 20% 90%;
+
+    --card: 222 47% 7%;
+    --card-foreground: 210 20% 90%;
+
+    --popover: 222 47% 7%;
+    --popover-foreground: 210 20% 90%;
+
+    --primary: 45 93% 47%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 220 20% 12%;
+    --secondary-foreground: 210 20% 80%;
+
+    --muted: 220 20% 12%;
+    --muted-foreground: 215 15% 50%;
+
+    --accent: 45 93% 47%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 15% 14%;
+    --input: 220 15% 14%;
+    --ring: 45 93% 47%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 222 50% 4%;
+    --sidebar-foreground: 215 15% 50%;
+    --sidebar-primary: 45 93% 47%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 45 93% 47%;
+    --sidebar-accent-foreground: 0 0% 0%;
+    --sidebar-border: 220 15% 10%;
+    --sidebar-ring: 45 93% 47%;
+
+    --gold: 45 93% 47%;
+    --gold-glow: 45 93% 55%;
+    --surface: 222 47% 7%;
+    --surface-hover: 220 20% 10%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Hide scrollbar */
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(220 15% 14%);
+    border-radius: 999px;
+  }
+}
+
+@layer utilities {
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+  .bg-gold {
+    background-color: hsl(var(--gold));
+  }
+  .border-gold {
+    border-color: hsl(var(--gold));
+  }
+  .shadow-card {
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.05), 0 8px 16px -4px rgba(0,0,0,0.4);
+  }
+  .shadow-gold-glow {
+    box-shadow: 0 0 20px rgba(212,175,55,0.2);
+  }
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
